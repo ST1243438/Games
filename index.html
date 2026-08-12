@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#090b12" />
+  <title>Shlok Games</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./">⚡ Shlok Games</a>
+    <input id="search" class="search" type="search" placeholder="Search games…" autocomplete="off" />
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">PLAY IN YOUR BROWSER</p>
+      <h1>Your own games arcade.</h1>
+      <p>Add HTML5 games to the <code>games</code> folder and list them in <code>assets/games.js</code>.</p>
+      <button id="randomBtn" class="primary">🎲 Random game</button>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>All Games</h2>
+        <span id="count"></span>
+      </div>
+      <div id="grid" class="grid"></div>
+      <p id="empty" class="empty" hidden>No games matched your search.</p>
+    </section>
+  </main>
+
+  <footer>Made for GitHub Pages · Static HTML/CSS/JS</footer>
+  <script src="assets/games.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
